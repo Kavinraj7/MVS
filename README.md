@@ -1,3 +1,16 @@
+# Portfolio Project
+
+This is a personal portfolio project built with React.
+
+## Scripts
+
+- `npm start` – Run development server
+- `npm run build` – Build for production
+
+## Deployment
+
+Configure environment variables in `.env` (see `.env.example`).
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
